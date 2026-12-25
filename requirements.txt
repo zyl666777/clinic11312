@@ -1,5 +1,8 @@
-streamlit
-pandas
-folium
-streamlit-folium
-geopy
+streamlit>=1.52
+pandas>=2.2
+folium>=0.17
+streamlit-folium>=0.25
+geopy>=2.4
+altair>=5
+openpyxl>=3.1
+tzdata
